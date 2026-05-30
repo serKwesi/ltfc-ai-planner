@@ -101,6 +101,15 @@ See [DEVELOPMENT.md](docs/DEVELOPMENT.md#frontend-architecture) for detailed com
 
 Uses **sql.js** (pure JavaScript SQLite) with JSON file persistence (`backend/data/ltfc.json`). No native modules or C++ build tools required.
 
+## Team & Contributions
+
+Built by a 5-person agile team as a university client project for Luton Town FC.
+
+| Contributor | Role |
+|---|---|
+| Kwasi Serebuor (serKwesi) | Team Lead — sprint planning, scope management, API integrations, Kanban delivery |
+| [teammate name] | [role] |
+
 ## License
 
 See [LICENSE](LICENSE.md)
